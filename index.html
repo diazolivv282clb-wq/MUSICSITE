@@ -1,1 +1,194 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>chords-MUSIC | Instrumentos y Acordes</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
 
+    <!-- ENCABEZADO -->
+    <header class="encabezado">
+        <div class="logo">chords<span>-MUSIC</span></div>
+        <nav class="menu">
+            <a href="#inicio">Inicio</a>
+            <a href="#beneficios">Por qué elegirnos</a>
+            <a href="#catalogo">Instrumentos</a>
+            <a href="#contacto">Contacto</a>
+            <button id="btn-carrito" onclick="verCarrito()">Carrito (<span id="contador">0</span>)</button>
+        </nav>
+    </header>
+
+    <!-- PORTADA PRINCIPAL -->
+    <section id="inicio" class="hero">
+        <div class="hero-contenido">
+            <p class="etiqueta">TIENDA DE INSTRUMENTOS MUSICALES</p>
+            <h1>chords-MUSIC</h1>
+            <p class="subtitulo">
+                Donde cada acorde cuenta. Instrumentos seleccionados para estudio, ensayo y escenario con garantía y asesoría personalizada.
+            </p>
+            <div class="hero-botones">
+                <a href="#catalogo" class="boton">Explorar catálogo</a>
+                <a href="#contacto" class="boton-secundario">Solicitar asesoría</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN DE BENEFICIOS -->
+    <section id="beneficios" class="beneficios">
+        <div class="contenedor">
+            <h2>Calidad y respaldo en cada compra</h2>
+            <div class="grid-beneficios">
+                <div class="caja-beneficio">
+                    <h3>Revisión antes de envío</h3>
+                    <p>Cada instrumento se calibra y revisa para que llegue listo para tocar.</p>
+                </div>
+                <div class="caja-beneficio">
+                    <h3>Precios para músicos</h3>
+                    <p>Opciones accesibles tanto para quienes empiezan como para proyectos en vivo.</p>
+                </div>
+                <div class="caja-beneficio">
+                    <h3>Garantía directa</h3>
+                    <p>Respaldo en tus compras y orientación para elegir el modelo correcto.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CATÁLOGO DE INSTRUMENTOS -->
+    <main id="catalogo" class="catalogo">
+        <div class="contenedor">
+            <div class="encabezado-seccion">
+                <h2>Catálogo de Instrumentos</h2>
+                <p>Elige tu equipo y agrégalo al carrito para cotizar o simular tu pedido.</p>
+            </div>
+
+            <div class="contenedor-productos">
+                <!-- Producto 1 -->
+                <div class="tarjeta">
+                    <img src="img/guitarra-electrica.jpg" alt="Guitarra Eléctrica Strat">
+                    <span class="categoria">Cuerdas Eléctricas</span>
+                    <h3>Guitarra Eléctrica Strat</h3>
+                    <p class="descripcion">Ideal para rock, blues y pop. Incluye cable y plumillas.</p>
+                    <p class="precio">$4,500 MXN</p>
+                    <button onclick="agregarAlCarrito('Guitarra Eléctrica Strat', 4500)">Agregar al carrito</button>
+                </div>
+
+                <!-- Producto 2 -->
+                <div class="tarjeta">
+                    <img src="img/guitarra-acustica.jpg" alt="Guitarra Acústica Clásica">
+                    <span class="categoria">Acústicas</span>
+                    <h3>Guitarra Acústica Clásica</h3>
+                    <p class="descripcion">Cuerdas de nylon y madera de cedro con sonido cálido.</p>
+                    <p class="precio">$2,200 MXN</p>
+                    <button onclick="agregarAlCarrito('Guitarra Acústica Clásica', 2200)">Agregar al carrito</button>
+                </div>
+
+                <!-- Producto 3 -->
+                <div class="tarjeta">
+                    <img src="img/teclado.jpg" alt="Teclado Casio 61 Teclas">
+                    <span class="categoria">Teclados y Armonía</span>
+                    <h3>Teclado Casio 61 Teclas</h3>
+                    <p class="descripcion">Con ritmos integrados, tonos variados y salida para audífonos.</p>
+                    <p class="precio">$3,800 MXN</p>
+                    <button onclick="agregarAlCarrito('Teclado Casio 61 Teclas', 3800)">Agregar al carrito</button>
+                </div>
+
+                <!-- Producto 4 -->
+                <div class="tarjeta">
+                    <img src="img/bateria.jpg" alt="Batería Completa 5 Piezas">
+                    <span class="categoria">Percusión</span>
+                    <h3>Batería Completa 5 Piezas</h3>
+                    <p class="descripcion">Incluye platillos, baquetas y banco ajustable para ensayo.</p>
+                    <p class="precio">$8,900 MXN</p>
+                    <button onclick="agregarAlCarrito('Batería Completa 5 Piezas', 8900)">Agregar al carrito</button>
+                </div>
+
+                <!-- Producto 5 -->
+                <div class="tarjeta">
+                    <img src="img/bajo.jpg" alt="Bajo Eléctrico 4 Cuerdas">
+                    <span class="categoria">Cuerdas Eléctricas</span>
+                    <h3>Bajo Eléctrico 4 Cuerdas</h3>
+                    <p class="descripcion">Cuerpo sólido y grave definido para rock, funk y sesión.</p>
+                    <p class="precio">$5,100 MXN</p>
+                    <button onclick="agregarAlCarrito('Bajo Eléctrico 4 Cuerdas', 5100)">Agregar al carrito</button>
+                </div>
+
+                <!-- Producto 6 -->
+                <div class="tarjeta">
+                    <img src="img/saxofon.jpg" alt="Saxofón Alto Dorado">
+                    <span class="categoria">Vientos</span>
+                    <h3>Saxofón Alto Dorado</h3>
+                    <p class="descripcion">Acabado lacado en dorado, incluye estuche rígido y boquilla.</p>
+                    <p class="precio">$11,500 MXN</p>
+                    <button onclick="agregarAlCarrito('Saxofón Alto Dorado', 11500)">Agregar al carrito</button>
+                </div>
+
+                <!-- Producto 7 -->
+                <div class="tarjeta">
+                    <img src="img/violin.jpg" alt="Violín 4/4 con Arco">
+                    <span class="categoria">Cuerdas Frotadas</span>
+                    <h3>Violín 4/4 con Arco</h3>
+                    <p class="descripcion">Ideal para estudio y repertorio clásico, incluye brea y estuche.</p>
+                    <p class="precio">$3,400 MXN</p>
+                    <button onclick="agregarAlCarrito('Violín 4/4 con Arco', 3400)">Agregar al carrito</button>
+                </div>
+
+                <!-- Producto 8 -->
+                <div class="tarjeta">
+                    <img src="img/ukulele.jpg" alt="Ukulele Soprano de Caoba">
+                    <span class="categoria">Acústicas</span>
+                    <h3>Ukulele Soprano de Caoba</h3>
+                    <p class="descripcion">Ligero y portátil, sonido alegre y fácil de transportar.</p>
+                    <p class="precio">$1,150 MXN</p>
+                    <button onclick="agregarAlCarrito('Ukulele Soprano de Caoba', 1150)">Agregar al carrito</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- MODAL DEL CARRITO -->
+    <div id="modal-carrito" class="modal">
+        <div class="modal-contenido">
+            <span class="cerrar" onclick="cerrarCarrito()">&times;</span>
+            <h2>Tu Carrito - chords-MUSIC</h2>
+            <ul id="lista-carrito"></ul>
+            <p class="total">Total a pagar: $<span id="total-precio">0</span> MXN</p>
+            <button class="boton" onclick="finalizarCompra()">Finalizar Compra</button>
+        </div>
+    </div>
+
+    <!-- FORMULARIO DE CONTACTO -->
+    <section id="contacto" class="contacto">
+        <div class="contenedor">
+            <h2>Contacto y Pedidos</h2>
+            <p class="texto-contacto">¿Buscas algún modelo en especial o necesitas ayuda con tu elección? Escríbenos.</p>
+            <form onsubmit="enviarFormulario(event)">
+                <input type="text" placeholder="Tu nombre completo" required>
+                <input type="email" placeholder="Tu correo electrónico" required>
+                <input type="text" placeholder="Instrumento de interés (opcional)">
+                <textarea placeholder="Escribe tu mensaje o duda..." rows="4" required></textarea>
+                <button type="submit" class="boton">Enviar mensaje</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- PIE DE PÁGINA -->
+    <footer>
+        <div class="contenedor pie-contenido">
+            <div>
+                <h3>chords-MUSIC</h3>
+                <p>Instrumentos musicales, accesorios y asesoría para estudiantes y artistas.</p>
+            </div>
+            <div>
+                <p>Horario: Lun a Sáb de 10:00 a 19:00 hrs</p>
+                <p>Correo: contacto@chordsmusic.ejemplo</p>
+            </div>
+        </div>
+        <p class="copyright">© 2026 chords-MUSIC - Proyecto Escolar de Desarrollo Web</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
